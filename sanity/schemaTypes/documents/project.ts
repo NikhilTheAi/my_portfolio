@@ -57,7 +57,8 @@ export const project = defineType({
     defineField({
       name: "projectType",
       title: "Project type",
-      type: "string",
+      type: "array",
+      of: [{ type: "string" }],
       options: {
         list: [
           { title: "AI/ML", value: "aiMl" },
